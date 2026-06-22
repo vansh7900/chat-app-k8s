@@ -1,0 +1,424 @@
+
+==> Audit <==
+┌─────────┬───────────────────────────────────────────────────────────────────────┬──────────┬────────┬─────────┬─────────────────────┬──────────┐
+│ COMMAND │                                 ARGS                                  │ PROFILE  │  USER  │ VERSION │     START TIME      │ END TIME │
+├─────────┼───────────────────────────────────────────────────────────────────────┼──────────┼────────┼─────────┼─────────────────────┼──────────┤
+│ start   │ --driver=docker --container-runtime=containerd --alsologtostderr -v=5 │ minikube │ config │ v1.38.1 │ 21 Jun 26 20:38 IST │          │
+└─────────┴───────────────────────────────────────────────────────────────────────┴──────────┴────────┴─────────┴─────────────────────┴──────────┘
+
+
+==> Last Start <==
+Log file created at: 2026/06/21 20:38:54
+Running on machine: fedora
+Binary: Built with gc go1.25.5 for linux/amd64
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I0621 20:38:54.200181   51654 out.go:360] Setting OutFile to fd 1 ...
+I0621 20:38:54.200296   51654 out.go:413] isatty.IsTerminal(1) = true
+I0621 20:38:54.200304   51654 out.go:374] Setting ErrFile to fd 2...
+I0621 20:38:54.200309   51654 out.go:413] isatty.IsTerminal(2) = true
+I0621 20:38:54.200559   51654 root.go:338] Updating PATH: /home/config/.minikube/bin
+W0621 20:38:54.200666   51654 root.go:314] Error reading config file at /home/config/.minikube/config/config.json: open /home/config/.minikube/config/config.json: no such file or directory
+I0621 20:38:54.200934   51654 out.go:368] Setting JSON to false
+I0621 20:38:54.202062   51654 start.go:134] hostinfo: {"hostname":"fedora","uptime":7483,"bootTime":1782047051,"procs":404,"os":"linux","platform":"fedora","platformFamily":"fedora","platformVersion":"44","kernelVersion":"7.0.12-201.fc44.x86_64","kernelArch":"x86_64","virtualizationSystem":"kvm","virtualizationRole":"host","hostId":"647626d4-8d6d-4c97-98f5-522b109464b3"}
+I0621 20:38:54.202157   51654 start.go:144] virtualization: kvm host
+I0621 20:38:54.207052   51654 out.go:179] 😄  minikube v1.38.1 on Fedora 44
+W0621 20:38:54.208819   51654 preload.go:371] Failed to list preload files: open /home/config/.minikube/cache/preloaded-tarball: no such file or directory
+I0621 20:38:54.208868   51654 notify.go:220] Checking for updates...
+I0621 20:38:54.208961   51654 driver.go:422] Setting default libvirt URI to qemu:///system
+I0621 20:38:54.233489   51654 docker.go:125] docker version: linux-29.5.3:
+I0621 20:38:54.233608   51654 cli_runner.go:164] Run: docker system info --format "{{json .}}"
+I0621 20:38:54.287811   51654 info.go:266] docker info: {ID:9b847f13-9f2e-4254-bf47-6e7e94ef918e Containers:6 ContainersRunning:5 ContainersPaused:0 ContainersStopped:1 Images:11 Driver:overlayfs DriverStatus:[[driver-type io.containerd.snapshotter.v1]] SystemStatus:<nil> Plugins:{Volume:[local] Network:[bridge host ipvlan macvlan null overlay] Authorization:<nil> Log:[awslogs fluentd gcplogs gelf journald json-file local splunk syslog]} MemoryLimit:true SwapLimit:true KernelMemory:false KernelMemoryTCP:false CPUCfsPeriod:true CPUCfsQuota:true CPUShares:true CPUSet:true PidsLimit:true IPv4Forwarding:true BridgeNfIptables:false BridgeNfIP6Tables:false Debug:false NFd:70 OomKillDisable:false NGoroutines:82 SystemTime:2026-06-21 20:38:54.280788588 +0530 IST LoggingDriver:json-file CgroupDriver:systemd NEventsListener:0 KernelVersion:7.0.12-201.fc44.x86_64 OperatingSystem:Fedora Linux 44 (Workstation Edition) OSType:linux Architecture:x86_64 IndexServerAddress:https://index.docker.io/v1/ RegistryConfig:{AllowNondistributableArtifactsCIDRs:[] AllowNondistributableArtifactsHostnames:[] InsecureRegistryCIDRs:[::1/128 127.0.0.0/8] IndexConfigs:{DockerIo:{Name:docker.io Mirrors:[] Secure:true Official:true}} Mirrors:[]} NCPU:4 MemTotal:12358807552 GenericResources:<nil> DockerRootDir:/var/lib/docker HTTPProxy: HTTPSProxy: NoProxy: Name:fedora Labels:[] ExperimentalBuild:false ServerVersion:29.5.3 ClusterStore: ClusterAdvertise: Runtimes:{Runc:{Path:runc}} DefaultRuntime:runc Swarm:{NodeID: NodeAddr: LocalNodeState:inactive ControlAvailable:false Error: RemoteManagers:<nil>} LiveRestoreEnabled:false Isolation: InitBinary:/usr/bin/tini-static ContainerdCommit:{ID:1.fc44 Expected:} RuncCommit:{ID: Expected:} InitCommit:{ID: Expected:} SecurityOptions:[name=seccomp,profile=builtin name=selinux name=cgroupns] ProductLicense: Warnings:<nil> ServerErrors:[] ClientInfo:{Debug:false Plugins:[map[Name:buildx Path:/usr/libexec/docker/cli-plugins/docker-buildx SchemaVersion:0.1.0 ShortDescription:Docker Buildx Vendor:Docker Inc. Version:0.34.0] map[Name:compose Path:/usr/libexec/docker/cli-plugins/docker-compose SchemaVersion:0.1.0 ShortDescription:Docker Compose Vendor:Docker Inc. Version:5.1.4]] Warnings:<nil>}}
+I0621 20:38:54.287905   51654 docker.go:320] overlay module found
+I0621 20:38:54.289791   51654 out.go:179] ✨  Using the docker driver based on user configuration
+I0621 20:38:54.290792   51654 start.go:310] selected driver: docker
+I0621 20:38:54.290818   51654 start.go:935] validating driver "docker" against <nil>
+I0621 20:38:54.290837   51654 start.go:946] status for docker: {Installed:true Healthy:true Running:false NeedsImprovement:false Error:<nil> Reason: Fix: Doc: Version:}
+I0621 20:38:54.290922   51654 cli_runner.go:164] Run: docker system info --format "{{json .}}"
+I0621 20:38:54.347517   51654 info.go:266] docker info: {ID:9b847f13-9f2e-4254-bf47-6e7e94ef918e Containers:6 ContainersRunning:5 ContainersPaused:0 ContainersStopped:1 Images:11 Driver:overlayfs DriverStatus:[[driver-type io.containerd.snapshotter.v1]] SystemStatus:<nil> Plugins:{Volume:[local] Network:[bridge host ipvlan macvlan null overlay] Authorization:<nil> Log:[awslogs fluentd gcplogs gelf journald json-file local splunk syslog]} MemoryLimit:true SwapLimit:true KernelMemory:false KernelMemoryTCP:false CPUCfsPeriod:true CPUCfsQuota:true CPUShares:true CPUSet:true PidsLimit:true IPv4Forwarding:true BridgeNfIptables:false BridgeNfIP6Tables:false Debug:false NFd:70 OomKillDisable:false NGoroutines:82 SystemTime:2026-06-21 20:38:54.337493023 +0530 IST LoggingDriver:json-file CgroupDriver:systemd NEventsListener:0 KernelVersion:7.0.12-201.fc44.x86_64 OperatingSystem:Fedora Linux 44 (Workstation Edition) OSType:linux Architecture:x86_64 IndexServerAddress:https://index.docker.io/v1/ RegistryConfig:{AllowNondistributableArtifactsCIDRs:[] AllowNondistributableArtifactsHostnames:[] InsecureRegistryCIDRs:[::1/128 127.0.0.0/8] IndexConfigs:{DockerIo:{Name:docker.io Mirrors:[] Secure:true Official:true}} Mirrors:[]} NCPU:4 MemTotal:12358807552 GenericResources:<nil> DockerRootDir:/var/lib/docker HTTPProxy: HTTPSProxy: NoProxy: Name:fedora Labels:[] ExperimentalBuild:false ServerVersion:29.5.3 ClusterStore: ClusterAdvertise: Runtimes:{Runc:{Path:runc}} DefaultRuntime:runc Swarm:{NodeID: NodeAddr: LocalNodeState:inactive ControlAvailable:false Error: RemoteManagers:<nil>} LiveRestoreEnabled:false Isolation: InitBinary:/usr/bin/tini-static ContainerdCommit:{ID:1.fc44 Expected:} RuncCommit:{ID: Expected:} InitCommit:{ID: Expected:} SecurityOptions:[name=seccomp,profile=builtin name=selinux name=cgroupns] ProductLicense: Warnings:<nil> ServerErrors:[] ClientInfo:{Debug:false Plugins:[map[Name:buildx Path:/usr/libexec/docker/cli-plugins/docker-buildx SchemaVersion:0.1.0 ShortDescription:Docker Buildx Vendor:Docker Inc. Version:0.34.0] map[Name:compose Path:/usr/libexec/docker/cli-plugins/docker-compose SchemaVersion:0.1.0 ShortDescription:Docker Compose Vendor:Docker Inc. Version:5.1.4]] Warnings:<nil>}}
+I0621 20:38:54.347629   51654 start_flags.go:332] no existing cluster config was found, will generate one from the flags 
+I0621 20:38:54.347975   51654 start_flags.go:416] Using suggested 3072MB memory alloc based on sys=11786MB, container=11786MB
+I0621 20:38:54.348120   51654 start_flags.go:1000] Wait components to verify : map[apiserver:true system_pods:true]
+I0621 20:38:54.349139   51654 out.go:179] 📌  Using Docker driver with root privileges
+I0621 20:38:54.350145   51654 cni.go:83] Creating CNI manager for ""
+I0621 20:38:54.350260   51654 cni.go:142] "docker" driver + "containerd" runtime found, recommending kindnet
+I0621 20:38:54.350271   51654 start_flags.go:341] Found "CNI" CNI - setting NetworkPlugin=cni
+I0621 20:38:54.350330   51654 start.go:358] cluster config:
+{Name:minikube KeepContext:false EmbedCerts:false MinikubeISO: KicBaseImage:gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 Memory:3072 CPUs:2 DiskSize:20000 Driver:docker HyperkitVpnKitSock: HyperkitVSockPorts:[] DockerEnv:[] ContainerVolumeMounts:[] InsecureRegistry:[] RegistryMirror:[] HostOnlyCIDR:192.168.59.1/24 HypervVirtualSwitch: HypervUseExternalSwitch:false HypervExternalAdapter: KVMNetwork:default KVMQemuURI:qemu:///system KVMGPU:false KVMHidden:false KVMNUMACount:1 APIServerPort:8443 DockerOpt:[] DisableDriverMounts:false NFSShare:[] NFSSharesRoot:/nfsshares UUID: NoVTXCheck:false DNSProxy:false HostDNSResolver:true HostOnlyNicType:virtio NatNicType:virtio SSHIPAddress: SSHUser:root SSHKey: SSHPort:22 KubernetesConfig:{KubernetesVersion:v1.35.1 ClusterName:minikube Namespace:default APIServerHAVIP: APIServerName:minikubeCA APIServerNames:[] APIServerIPs:[] DNSDomain:cluster.local ContainerRuntime:containerd CRISocket: NetworkPlugin:cni FeatureGates: ServiceCIDR:10.96.0.0/12 ImageRepository: LoadBalancerStartIP: LoadBalancerEndIP: CustomIngressCert: RegistryAliases: ExtraOptions:[] ShouldLoadCachedImages:true EnableDefaultCNI:false CNI:} Nodes:[{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:containerd ControlPlane:true Worker:true}] Addons:map[] CustomAddonImages:map[] CustomAddonRegistries:map[] VerifyComponents:map[apiserver:true system_pods:true] StartHostTimeout:6m0s ScheduledStop:<nil> ExposedPorts:[] ListenAddress: Network: Subnet: MultiNodeRequested:false ExtraDisks:0 CertExpiration:26280h0m0s MountString: Mount9PVersion:9p2000.L MountGID:docker MountIP: MountMSize:262144 MountOptions:[] MountPort:0 MountType:9p MountUID:docker BinaryMirror: DisableOptimizations:false DisableMetrics:false DisableCoreDNSLog:false CustomQemuFirmwarePath: SocketVMnetClientPath: SocketVMnetPath: StaticIP: SSHAuthSock: SSHAgentPID:0 GPUs: AutoPauseInterval:1m0s Rosetta:false}
+I0621 20:38:54.353039   51654 out.go:179] 👍  Starting "minikube" primary control-plane node in "minikube" cluster
+I0621 20:38:54.354059   51654 cache.go:135] Beginning downloading kic base image for docker with containerd
+I0621 20:38:54.355111   51654 out.go:179] 🚜  Pulling base image v0.0.50 ...
+I0621 20:38:54.356847   51654 preload.go:187] Checking if preload exists for k8s version v1.35.1 and runtime containerd
+I0621 20:38:54.356907   51654 image.go:82] Checking for gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 in local docker daemon
+I0621 20:38:54.556548   51654 cache.go:164] Downloading gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 to local cache
+I0621 20:38:54.556670   51654 image.go:66] Checking for gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 in local cache directory
+I0621 20:38:54.556850   51654 image.go:151] Writing gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 to local cache
+I0621 20:38:54.556964   51654 image.go:160] Getting image gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93
+I0621 20:38:58.203708   51654 image.go:173] Writing image gcr.io/k8s-minikube/kicbase:v0.0.50
+I0621 20:39:02.113097   51654 preload.go:147] Found remote preload: https://storage.googleapis.com/minikube-preloaded-volume-tarballs/v18/v1.35.1/preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4
+I0621 20:39:02.113121   51654 cache.go:66] Caching tarball of preloaded images
+I0621 20:39:02.113287   51654 preload.go:187] Checking if preload exists for k8s version v1.35.1 and runtime containerd
+I0621 20:39:02.114272   51654 out.go:179] 💾  Downloading Kubernetes v1.35.1 preload ...
+I0621 20:39:02.115860   51654 preload.go:268] Downloading preload from https://storage.googleapis.com/minikube-preloaded-volume-tarballs/v18/v1.35.1/preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4
+I0621 20:39:02.115871   51654 preload.go:335] getting checksum for preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4 from gcs api...
+I0621 20:39:05.743858   51654 preload.go:312] Got checksum from GCS API "880b1c967459e72f536b87facbddb022"
+I0621 20:39:05.743982   51654 download.go:113] Downloading: https://storage.googleapis.com/minikube-preloaded-volume-tarballs/v18/v1.35.1/preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4?checksum=md5:880b1c967459e72f536b87facbddb022 -> /home/config/.minikube/cache/preloaded-tarball/preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4
+I0621 21:00:43.693681   51654 cache.go:167] successfully saved gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 as a tarball
+I0621 21:00:43.693696   51654 cache.go:177] Loading gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 from local cache
+I0621 21:00:50.684900   51654 image.go:305] response: {"stream":"Loaded image: gcr.io/k8s-minikube/kicbase:v0.0.50\n"}
+I0621 21:00:54.697370   51654 cache.go:179] successfully loaded and using gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 from cached tarball
+I0621 21:01:49.648769   51654 cache.go:69] Finished verifying existence of preloaded tar for v1.35.1 on containerd
+I0621 21:01:49.649096   51654 profile.go:143] Saving config to /home/config/.minikube/profiles/minikube/config.json ...
+I0621 21:01:49.649133   51654 lock.go:61] WriteFile acquiring /home/config/.minikube/profiles/minikube/config.json: {Name:mk14add0cc7ac95d66e20e4ddf94ceea5b12c6cd Timeout:1m0s Delay:500ms}
+I0621 21:01:49.649403   51654 cache.go:244] Successfully downloaded all kic artifacts
+I0621 21:01:49.649436   51654 start.go:359] acquireMachinesLock for minikube: {Name:mk86bca0ba125b44d2cd52f27811ceda9fd52460 Timeout:10m0s Delay:500ms}
+I0621 21:01:49.649466   51654 start.go:363] duration metric: took 17.861µs to acquireMachinesLock for "minikube"
+I0621 21:01:49.649486   51654 start.go:92] Provisioning new machine with config: &{Name:minikube KeepContext:false EmbedCerts:false MinikubeISO: KicBaseImage:gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 Memory:3072 CPUs:2 DiskSize:20000 Driver:docker HyperkitVpnKitSock: HyperkitVSockPorts:[] DockerEnv:[] ContainerVolumeMounts:[] InsecureRegistry:[] RegistryMirror:[] HostOnlyCIDR:192.168.59.1/24 HypervVirtualSwitch: HypervUseExternalSwitch:false HypervExternalAdapter: KVMNetwork:default KVMQemuURI:qemu:///system KVMGPU:false KVMHidden:false KVMNUMACount:1 APIServerPort:8443 DockerOpt:[] DisableDriverMounts:false NFSShare:[] NFSSharesRoot:/nfsshares UUID: NoVTXCheck:false DNSProxy:false HostDNSResolver:true HostOnlyNicType:virtio NatNicType:virtio SSHIPAddress: SSHUser:root SSHKey: SSHPort:22 KubernetesConfig:{KubernetesVersion:v1.35.1 ClusterName:minikube Namespace:default APIServerHAVIP: APIServerName:minikubeCA APIServerNames:[] APIServerIPs:[] DNSDomain:cluster.local ContainerRuntime:containerd CRISocket: NetworkPlugin:cni FeatureGates: ServiceCIDR:10.96.0.0/12 ImageRepository: LoadBalancerStartIP: LoadBalancerEndIP: CustomIngressCert: RegistryAliases: ExtraOptions:[] ShouldLoadCachedImages:true EnableDefaultCNI:false CNI:} Nodes:[{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:containerd ControlPlane:true Worker:true}] Addons:map[] CustomAddonImages:map[] CustomAddonRegistries:map[] VerifyComponents:map[apiserver:true system_pods:true] StartHostTimeout:6m0s ScheduledStop:<nil> ExposedPorts:[] ListenAddress: Network: Subnet: MultiNodeRequested:false ExtraDisks:0 CertExpiration:26280h0m0s MountString: Mount9PVersion:9p2000.L MountGID:docker MountIP: MountMSize:262144 MountOptions:[] MountPort:0 MountType:9p MountUID:docker BinaryMirror: DisableOptimizations:false DisableMetrics:false DisableCoreDNSLog:false CustomQemuFirmwarePath: SocketVMnetClientPath: SocketVMnetPath: StaticIP: SSHAuthSock: SSHAgentPID:0 GPUs: AutoPauseInterval:1m0s Rosetta:false} &{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:containerd ControlPlane:true Worker:true}
+I0621 21:01:49.649554   51654 start.go:124] createHost starting for "" (driver="docker")
+I0621 21:01:49.662808   51654 out.go:252] 🔥  Creating docker container (CPUs=2, Memory=3072MB) ...
+I0621 21:01:49.663060   51654 start.go:158] libmachine.API.Create for "minikube" (driver="docker")
+I0621 21:01:49.663078   51654 client.go:173] LocalClient.Create starting
+I0621 21:01:49.663197   51654 main.go:144] libmachine: Creating CA: /home/config/.minikube/certs/ca.pem
+I0621 21:01:49.730247   51654 main.go:144] libmachine: Creating client certificate: /home/config/.minikube/certs/cert.pem
+I0621 21:01:49.768617   51654 cli_runner.go:164] Run: docker network inspect minikube --format "{"Name": "{{.Name}}","Driver": "{{.Driver}}","Subnet": "{{range .IPAM.Config}}{{.Subnet}}{{end}}","Gateway": "{{range .IPAM.Config}}{{.Gateway}}{{end}}","MTU": {{if (index .Options "com.docker.network.driver.mtu")}}{{(index .Options "com.docker.network.driver.mtu")}}{{else}}0{{end}}, "ContainerIPs": [{{range $k,$v := .Containers }}"{{$v.IPv4Address}}",{{end}}]}"
+W0621 21:01:49.786369   51654 cli_runner.go:211] docker network inspect minikube --format "{"Name": "{{.Name}}","Driver": "{{.Driver}}","Subnet": "{{range .IPAM.Config}}{{.Subnet}}{{end}}","Gateway": "{{range .IPAM.Config}}{{.Gateway}}{{end}}","MTU": {{if (index .Options "com.docker.network.driver.mtu")}}{{(index .Options "com.docker.network.driver.mtu")}}{{else}}0{{end}}, "ContainerIPs": [{{range $k,$v := .Containers }}"{{$v.IPv4Address}}",{{end}}]}" returned with exit code 1
+I0621 21:01:49.786442   51654 network_create.go:285] running [docker network inspect minikube] to gather additional debugging logs...
+I0621 21:01:49.786459   51654 cli_runner.go:164] Run: docker network inspect minikube
+W0621 21:01:49.798731   51654 cli_runner.go:211] docker network inspect minikube returned with exit code 1
+I0621 21:01:49.798756   51654 network_create.go:288] error running [docker network inspect minikube]: docker network inspect minikube: exit status 1
+stdout:
+[]
+
+stderr:
+Error response from daemon: network minikube not found
+I0621 21:01:49.798772   51654 network_create.go:290] output of [docker network inspect minikube]: -- stdout --
+[]
+
+-- /stdout --
+** stderr ** 
+Error response from daemon: network minikube not found
+
+** /stderr **
+I0621 21:01:49.798837   51654 cli_runner.go:164] Run: docker network inspect bridge --format "{"Name": "{{.Name}}","Driver": "{{.Driver}}","Subnet": "{{range .IPAM.Config}}{{.Subnet}}{{end}}","Gateway": "{{range .IPAM.Config}}{{.Gateway}}{{end}}","MTU": {{if (index .Options "com.docker.network.driver.mtu")}}{{(index .Options "com.docker.network.driver.mtu")}}{{else}}0{{end}}, "ContainerIPs": [{{range $k,$v := .Containers }}"{{$v.IPv4Address}}",{{end}}]}"
+I0621 21:01:49.811966   51654 network.go:205] using free private subnet 192.168.49.0/24: &{IP:192.168.49.0 Netmask:255.255.255.0 Prefix:24 CIDR:192.168.49.0/24 Gateway:192.168.49.1 ClientMin:192.168.49.2 ClientMax:192.168.49.254 Broadcast:192.168.49.255 IsPrivate:true Interface:{IfaceName: IfaceIPv4: IfaceMTU:0 IfaceMAC:} reservation:0xc00028a388}
+I0621 21:01:49.812004   51654 network_create.go:125] attempt to create docker network minikube 192.168.49.0/24 with gateway 192.168.49.1 and MTU of 1500 ...
+I0621 21:01:49.812050   51654 cli_runner.go:164] Run: docker network create --driver=bridge --subnet=192.168.49.0/24 --gateway=192.168.49.1 -o --ip-masq -o --icc -o com.docker.network.driver.mtu=1500 --label=created_by.minikube.sigs.k8s.io=true --label=name.minikube.sigs.k8s.io=minikube minikube
+I0621 21:01:49.968626   51654 network_create.go:109] docker network minikube 192.168.49.0/24 created
+I0621 21:01:49.968659   51654 kic.go:120] calculated static IP "192.168.49.2" for the "minikube" container
+I0621 21:01:49.968827   51654 cli_runner.go:164] Run: docker ps -a --format {{.Names}}
+I0621 21:01:50.017022   51654 cli_runner.go:164] Run: docker volume create minikube --label name.minikube.sigs.k8s.io=minikube --label created_by.minikube.sigs.k8s.io=true
+I0621 21:01:50.040674   51654 oci.go:102] Successfully created a docker volume minikube
+I0621 21:01:50.040749   51654 cli_runner.go:164] Run: docker run --rm --name minikube-preload-sidecar --label created_by.minikube.sigs.k8s.io=true --label name.minikube.sigs.k8s.io=minikube --entrypoint /usr/bin/test -v minikube:/var gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 -d /var/lib
+I0621 21:01:50.961002   51654 oci.go:106] Successfully prepared a docker volume minikube
+I0621 21:01:50.961054   51654 preload.go:187] Checking if preload exists for k8s version v1.35.1 and runtime containerd
+I0621 21:01:50.961070   51654 kic.go:193] Starting extracting preloaded images to volume ...
+I0621 21:01:50.961132   51654 cli_runner.go:164] Run: docker run --rm --entrypoint /usr/bin/tar -v /home/config/.minikube/cache/preloaded-tarball/preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4:/preloaded.tar:ro -v minikube:/extractDir gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 -I lz4 -xf /preloaded.tar -C /extractDir
+W0621 21:01:51.573241   51654 cli_runner.go:211] docker run --rm --entrypoint /usr/bin/tar -v /home/config/.minikube/cache/preloaded-tarball/preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4:/preloaded.tar:ro -v minikube:/extractDir gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 -I lz4 -xf /preloaded.tar -C /extractDir returned with exit code 2
+I0621 21:01:51.573276   51654 kic.go:200] Unable to extract preloaded tarball to volume: docker run --rm --entrypoint /usr/bin/tar -v /home/config/.minikube/cache/preloaded-tarball/preloaded-images-k8s-v18-v1.35.1-containerd-overlay2-amd64.tar.lz4:/preloaded.tar:ro -v minikube:/extractDir gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 -I lz4 -xf /preloaded.tar -C /extractDir: exit status 2
+stdout:
+
+stderr:
+tar (child): /preloaded.tar: Cannot open: Permission denied
+tar (child): Error is not recoverable: exiting now
+/usr/bin/tar: Child returned status 2
+/usr/bin/tar: Error is not recoverable: exiting now
+W0621 21:01:51.573467   51654 cgroups_linux.go:77] Your kernel does not support swap limit capabilities or the cgroup is not mounted.
+W0621 21:01:51.573497   51654 oci.go:251] Your kernel does not support CPU cfs period/quota or the cgroup is not mounted.
+I0621 21:01:51.573628   51654 cli_runner.go:164] Run: docker info --format "'{{json .SecurityOptions}}'"
+I0621 21:01:51.628568   51654 cli_runner.go:164] Run: docker run -d -t --privileged --security-opt seccomp=unconfined --tmpfs /tmp --tmpfs /run -v /lib/modules:/lib/modules:ro --hostname minikube --name minikube --label created_by.minikube.sigs.k8s.io=true --label name.minikube.sigs.k8s.io=minikube --label role.minikube.sigs.k8s.io= --label mode.minikube.sigs.k8s.io=minikube --network minikube --ip 192.168.49.2 --volume minikube:/var --security-opt apparmor=unconfined --memory=3072mb -e container=docker --expose 8443 --publish=127.0.0.1::8443 --publish=127.0.0.1::22 --publish=127.0.0.1::2376 --publish=127.0.0.1::5000 --publish=127.0.0.1::32443 gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93
+I0621 21:01:52.236026   51654 cli_runner.go:164] Run: docker container inspect minikube --format={{.State.Running}}
+I0621 21:01:52.258481   51654 cli_runner.go:164] Run: docker container inspect minikube --format={{.State.Status}}
+I0621 21:01:52.279881   51654 cli_runner.go:164] Run: docker exec minikube stat /var/lib/dpkg/alternatives/iptables
+I0621 21:01:52.334618   51654 oci.go:143] the created container "minikube" has a running status.
+I0621 21:01:52.334645   51654 kic.go:224] Creating ssh key for kic: /home/config/.minikube/machines/minikube/id_rsa...
+I0621 21:01:52.404194   51654 vm_assets.go:164] NewFileAsset: /home/config/.minikube/machines/minikube/id_rsa.pub -> /home/docker/.ssh/authorized_keys
+I0621 21:01:52.404271   51654 kic_runner.go:190] docker (temp): /home/config/.minikube/machines/minikube/id_rsa.pub --> /home/docker/.ssh/authorized_keys (381 bytes)
+I0621 21:01:52.463896   51654 cli_runner.go:164] Run: docker container inspect minikube --format={{.State.Status}}
+I0621 21:01:52.480384   51654 kic_runner.go:92] Run: chown docker:docker /home/docker/.ssh/authorized_keys
+I0621 21:01:52.480403   51654 kic_runner.go:113] Args: [docker exec --privileged minikube chown docker:docker /home/docker/.ssh/authorized_keys]
+I0621 21:01:52.564552   51654 cli_runner.go:164] Run: docker container inspect minikube --format={{.State.Status}}
+I0621 21:01:52.602129   51654 machine.go:96] provisionDockerMachine start ...
+I0621 21:01:52.602255   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:52.640503   51654 main.go:144] libmachine: Using SSH client type: native
+I0621 21:01:52.642183   51654 main.go:144] libmachine: &{{{<nil> 0 [] [] []} docker [0x906360] 0x909000 <nil>  [] 0s} 127.0.0.1 32773 <nil> <nil>}
+I0621 21:01:52.642237   51654 main.go:144] libmachine: About to run SSH command:
+hostname
+I0621 21:01:52.644677   51654 main.go:144] libmachine: Error dialing TCP: ssh: handshake failed: read tcp 127.0.0.1:36796->127.0.0.1:32773: read: connection reset by peer
+I0621 21:01:55.772059   51654 main.go:144] libmachine: SSH cmd err, output: <nil>: minikube
+
+I0621 21:01:55.772105   51654 ubuntu.go:182] provisioning hostname "minikube"
+I0621 21:01:55.772255   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:55.788264   51654 main.go:144] libmachine: Using SSH client type: native
+I0621 21:01:55.788789   51654 main.go:144] libmachine: &{{{<nil> 0 [] [] []} docker [0x906360] 0x909000 <nil>  [] 0s} 127.0.0.1 32773 <nil> <nil>}
+I0621 21:01:55.788817   51654 main.go:144] libmachine: About to run SSH command:
+sudo hostname minikube && echo "minikube" | sudo tee /etc/hostname
+I0621 21:01:55.931617   51654 main.go:144] libmachine: SSH cmd err, output: <nil>: minikube
+
+I0621 21:01:55.931673   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:55.946437   51654 main.go:144] libmachine: Using SSH client type: native
+I0621 21:01:55.946704   51654 main.go:144] libmachine: &{{{<nil> 0 [] [] []} docker [0x906360] 0x909000 <nil>  [] 0s} 127.0.0.1 32773 <nil> <nil>}
+I0621 21:01:55.946787   51654 main.go:144] libmachine: About to run SSH command:
+
+		if ! grep -xq '.*\sminikube' /etc/hosts; then
+			if grep -xq '127.0.1.1\s.*' /etc/hosts; then
+				sudo sed -i 's/^127.0.1.1\s.*/127.0.1.1 minikube/g' /etc/hosts;
+			else 
+				echo '127.0.1.1 minikube' | sudo tee -a /etc/hosts; 
+			fi
+		fi
+I0621 21:01:56.076526   51654 main.go:144] libmachine: SSH cmd err, output: <nil>: 
+I0621 21:01:56.076555   51654 ubuntu.go:188] set auth options {CertDir:/home/config/.minikube CaCertPath:/home/config/.minikube/certs/ca.pem CaPrivateKeyPath:/home/config/.minikube/certs/ca-key.pem CaCertRemotePath:/etc/docker/ca.pem ServerCertPath:/home/config/.minikube/machines/server.pem ServerKeyPath:/home/config/.minikube/machines/server-key.pem ClientKeyPath:/home/config/.minikube/certs/key.pem ServerCertRemotePath:/etc/docker/server.pem ServerKeyRemotePath:/etc/docker/server-key.pem ClientCertPath:/home/config/.minikube/certs/cert.pem ServerCertSANs:[] StorePath:/home/config/.minikube}
+I0621 21:01:56.076573   51654 ubuntu.go:190] setting up certificates
+I0621 21:01:56.076581   51654 provision.go:83] configureAuth start
+I0621 21:01:56.076635   51654 cli_runner.go:164] Run: docker container inspect -f "{{range .NetworkSettings.Networks}}{{.IPAddress}},{{.GlobalIPv6Address}}{{end}}" minikube
+I0621 21:01:56.089959   51654 provision.go:142] copyHostCerts
+I0621 21:01:56.090017   51654 vm_assets.go:164] NewFileAsset: /home/config/.minikube/certs/ca.pem -> /home/config/.minikube/ca.pem
+I0621 21:01:56.090066   51654 exec_runner.go:150] cp: /home/config/.minikube/certs/ca.pem --> /home/config/.minikube/ca.pem (1078 bytes)
+I0621 21:01:56.090266   51654 vm_assets.go:164] NewFileAsset: /home/config/.minikube/certs/cert.pem -> /home/config/.minikube/cert.pem
+I0621 21:01:56.090305   51654 exec_runner.go:150] cp: /home/config/.minikube/certs/cert.pem --> /home/config/.minikube/cert.pem (1123 bytes)
+I0621 21:01:56.090386   51654 vm_assets.go:164] NewFileAsset: /home/config/.minikube/certs/key.pem -> /home/config/.minikube/key.pem
+I0621 21:01:56.090412   51654 exec_runner.go:150] cp: /home/config/.minikube/certs/key.pem --> /home/config/.minikube/key.pem (1679 bytes)
+I0621 21:01:56.090486   51654 provision.go:116] generating server cert: /home/config/.minikube/machines/server.pem ca-key=/home/config/.minikube/certs/ca.pem private-key=/home/config/.minikube/certs/ca-key.pem org=config.minikube san=[127.0.0.1 192.168.49.2 localhost minikube]
+I0621 21:01:56.185750   51654 provision.go:176] copyRemoteCerts
+I0621 21:01:56.185906   51654 ssh_runner.go:194] Run: sudo mkdir -p /etc/docker /etc/docker /etc/docker
+I0621 21:01:56.185945   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:56.201099   51654 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:32773 SSHKeyPath:/home/config/.minikube/machines/minikube/id_rsa Username:docker}
+I0621 21:01:56.294794   51654 vm_assets.go:164] NewFileAsset: /home/config/.minikube/certs/ca.pem -> /etc/docker/ca.pem
+I0621 21:01:56.294847   51654 ssh_runner.go:361] scp /home/config/.minikube/certs/ca.pem --> /etc/docker/ca.pem (1078 bytes)
+I0621 21:01:56.312791   51654 vm_assets.go:164] NewFileAsset: /home/config/.minikube/machines/server.pem -> /etc/docker/server.pem
+I0621 21:01:56.312839   51654 ssh_runner.go:361] scp /home/config/.minikube/machines/server.pem --> /etc/docker/server.pem (1180 bytes)
+I0621 21:01:56.332826   51654 vm_assets.go:164] NewFileAsset: /home/config/.minikube/machines/server-key.pem -> /etc/docker/server-key.pem
+I0621 21:01:56.332878   51654 ssh_runner.go:361] scp /home/config/.minikube/machines/server-key.pem --> /etc/docker/server-key.pem (1675 bytes)
+I0621 21:01:56.350327   51654 provision.go:86] duration metric: took 273.730037ms to configureAuth
+I0621 21:01:56.350348   51654 ubuntu.go:206] setting minikube options for container-runtime
+I0621 21:01:56.350531   51654 config.go:183] Loaded profile config "minikube": Driver=docker, ContainerRuntime=containerd, KubernetesVersion=v1.35.1
+I0621 21:01:56.350546   51654 machine.go:99] duration metric: took 3.748389995s to provisionDockerMachine
+I0621 21:01:56.350555   51654 client.go:176] duration metric: took 6.687467169s to LocalClient.Create
+I0621 21:01:56.350573   51654 start.go:166] duration metric: took 6.687514728s to libmachine.API.Create "minikube"
+I0621 21:01:56.350586   51654 start.go:292] postStartSetup for "minikube" (driver="docker")
+I0621 21:01:56.350597   51654 start.go:321] creating required directories: [/etc/kubernetes/addons /etc/kubernetes/manifests /var/tmp/minikube /var/lib/minikube /var/lib/minikube/certs /var/lib/minikube/images /var/lib/minikube/binaries /tmp/gvisor /usr/share/ca-certificates /etc/ssl/certs]
+I0621 21:01:56.350643   51654 ssh_runner.go:194] Run: sudo mkdir -p /etc/kubernetes/addons /etc/kubernetes/manifests /var/tmp/minikube /var/lib/minikube /var/lib/minikube/certs /var/lib/minikube/images /var/lib/minikube/binaries /tmp/gvisor /usr/share/ca-certificates /etc/ssl/certs
+I0621 21:01:56.350691   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:56.366572   51654 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:32773 SSHKeyPath:/home/config/.minikube/machines/minikube/id_rsa Username:docker}
+I0621 21:01:56.461514   51654 ssh_runner.go:194] Run: cat /etc/os-release
+I0621 21:01:56.463918   51654 main.go:144] libmachine: Couldn't set key VERSION_CODENAME, no corresponding struct field found
+I0621 21:01:56.463943   51654 info.go:137] Remote host: Debian GNU/Linux 12 (bookworm)
+I0621 21:01:56.463954   51654 filesync.go:125] Scanning /home/config/.minikube/addons for local assets ...
+I0621 21:01:56.464017   51654 filesync.go:125] Scanning /home/config/.minikube/files for local assets ...
+I0621 21:01:56.464044   51654 start.go:295] duration metric: took 113.450034ms for postStartSetup
+I0621 21:01:56.464292   51654 cli_runner.go:164] Run: docker container inspect -f "{{range .NetworkSettings.Networks}}{{.IPAddress}},{{.GlobalIPv6Address}}{{end}}" minikube
+I0621 21:01:56.478828   51654 profile.go:143] Saving config to /home/config/.minikube/profiles/minikube/config.json ...
+I0621 21:01:56.479069   51654 ssh_runner.go:194] Run: sh -c "df -h /var | awk 'NR==2{print $5}'"
+I0621 21:01:56.479096   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:56.493924   51654 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:32773 SSHKeyPath:/home/config/.minikube/machines/minikube/id_rsa Username:docker}
+I0621 21:01:56.585409   51654 ssh_runner.go:194] Run: sh -c "df -BG /var | awk 'NR==2{print $4}'"
+I0621 21:01:56.588558   51654 start.go:127] duration metric: took 6.938989494s to createHost
+I0621 21:01:56.588578   51654 start.go:82] releasing machines lock for "minikube", held for 6.939102966s
+I0621 21:01:56.588635   51654 cli_runner.go:164] Run: docker container inspect -f "{{range .NetworkSettings.Networks}}{{.IPAddress}},{{.GlobalIPv6Address}}{{end}}" minikube
+I0621 21:01:56.600512   51654 ssh_runner.go:194] Run: cat /version.json
+I0621 21:01:56.600550   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:56.600566   51654 ssh_runner.go:194] Run: curl -sS -m 2 https://registry.k8s.io/
+I0621 21:01:56.600624   51654 cli_runner.go:164] Run: docker container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I0621 21:01:56.619199   51654 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:32773 SSHKeyPath:/home/config/.minikube/machines/minikube/id_rsa Username:docker}
+I0621 21:01:56.620370   51654 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:32773 SSHKeyPath:/home/config/.minikube/machines/minikube/id_rsa Username:docker}
+I0621 21:01:56.714475   51654 ssh_runner.go:194] Run: systemctl --version
+I0621 21:01:57.038697   51654 ssh_runner.go:194] Run: sh -c "stat /etc/cni/net.d/*loopback.conf*"
+W0621 21:01:57.042252   51654 cni.go:208] loopback cni configuration skipped: "/etc/cni/net.d/*loopback.conf*" not found
+I0621 21:01:57.042319   51654 ssh_runner.go:194] Run: sudo find /etc/cni/net.d -maxdepth 1 -type f ( ( -name *bridge* -or -name *podman* ) -and -not -name *.mk_disabled ) -printf "%p, " -exec sh -c "sudo mv {} {}.mk_disabled" ;
+I0621 21:01:57.067324   51654 cni.go:261] disabled [/etc/cni/net.d/10-crio-bridge.conflist.disabled, /etc/cni/net.d/87-podman-bridge.conflist] bridge cni config(s)
+I0621 21:01:57.067349   51654 start.go:497] detecting cgroup driver to use...
+I0621 21:01:57.067374   51654 detect.go:178] detected "systemd" cgroup driver on host os
+I0621 21:01:57.067402   51654 ssh_runner.go:194] Run: sudo systemctl stop -f crio
+I0621 21:01:57.080145   51654 ssh_runner.go:194] Run: sudo systemctl is-active --quiet service crio
+I0621 21:01:57.091234   51654 docker.go:217] disabling cri-docker service (if available) ...
+I0621 21:01:57.091286   51654 ssh_runner.go:194] Run: sudo systemctl stop -f cri-docker.socket
+I0621 21:01:57.107689   51654 ssh_runner.go:194] Run: sudo systemctl stop -f cri-docker.service
+I0621 21:01:57.125756   51654 ssh_runner.go:194] Run: sudo systemctl disable cri-docker.socket
+I0621 21:01:57.221112   51654 ssh_runner.go:194] Run: sudo systemctl mask cri-docker.service
+I0621 21:01:57.323297   51654 docker.go:233] disabling docker service ...
+I0621 21:01:57.323916   51654 ssh_runner.go:194] Run: sudo systemctl stop -f docker.socket
+I0621 21:01:57.341604   51654 ssh_runner.go:194] Run: sudo systemctl stop -f docker.service
+I0621 21:01:57.355607   51654 ssh_runner.go:194] Run: sudo systemctl disable docker.socket
+I0621 21:01:57.459280   51654 ssh_runner.go:194] Run: sudo systemctl mask docker.service
+I0621 21:01:57.553709   51654 ssh_runner.go:194] Run: sudo systemctl is-active --quiet service docker
+I0621 21:01:57.564127   51654 ssh_runner.go:194] Run: /bin/bash -c "sudo mkdir -p /etc && printf %s "runtime-endpoint: unix:///run/containerd/containerd.sock
+" | sudo tee /etc/crictl.yaml"
+I0621 21:01:57.578881   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i -r 's|^( *)sandbox_image = .*$|\1sandbox_image = "registry.k8s.io/pause:3.10.1"|' /etc/containerd/config.toml"
+I0621 21:01:57.588325   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i -r 's|^( *)restrict_oom_score_adj = .*$|\1restrict_oom_score_adj = false|' /etc/containerd/config.toml"
+I0621 21:01:57.598065   51654 containerd.go:146] configuring containerd to use "systemd" as cgroup driver...
+I0621 21:01:57.598120   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i -r 's|^( *)SystemdCgroup = .*$|\1SystemdCgroup = true|g' /etc/containerd/config.toml"
+I0621 21:01:57.611017   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i 's|"io.containerd.runtime.v1.linux"|"io.containerd.runc.v2"|g' /etc/containerd/config.toml"
+I0621 21:01:57.621591   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i '/systemd_cgroup/d' /etc/containerd/config.toml"
+I0621 21:01:57.635124   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i 's|"io.containerd.runc.v1"|"io.containerd.runc.v2"|g' /etc/containerd/config.toml"
+I0621 21:01:57.647501   51654 ssh_runner.go:194] Run: sh -c "sudo rm -rf /etc/cni/net.mk"
+I0621 21:01:57.655271   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i -r 's|^( *)conf_dir = .*$|\1conf_dir = "/etc/cni/net.d"|g' /etc/containerd/config.toml"
+I0621 21:01:57.665246   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i '/^ *enable_unprivileged_ports = .*/d' /etc/containerd/config.toml"
+I0621 21:01:57.675129   51654 ssh_runner.go:194] Run: sh -c "sudo sed -i -r 's|^( *)\[plugins."io.containerd.grpc.v1.cri"\]|&\n\1  enable_unprivileged_ports = true|' /etc/containerd/config.toml"
+I0621 21:01:57.685454   51654 ssh_runner.go:194] Run: sudo sysctl net.bridge.bridge-nf-call-iptables
+I0621 21:01:57.694814   51654 ssh_runner.go:194] Run: sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
+I0621 21:01:57.701950   51654 ssh_runner.go:194] Run: sudo systemctl daemon-reload
+I0621 21:01:57.807169   51654 ssh_runner.go:194] Run: sudo systemctl restart containerd
+I0621 21:01:57.862292   51654 start.go:554] Will wait 60s for socket path /run/containerd/containerd.sock
+I0621 21:01:57.862433   51654 ssh_runner.go:194] Run: stat /run/containerd/containerd.sock
+I0621 21:01:57.866185   51654 start.go:575] Will wait 60s for crictl version
+I0621 21:01:57.866244   51654 ssh_runner.go:194] Run: which crictl
+I0621 21:01:57.869513   51654 ssh_runner.go:194] Run: sudo /usr/local/bin/crictl version
+I0621 21:01:57.892497   51654 retry.go:85] will retry after 12s: Temporary Error: sudo /usr/local/bin/crictl version: Process exited with status 1
+stdout:
+
+stderr:
+time="2026-06-21T15:31:57Z" level=fatal msg="validate service connection: validate CRI v1 runtime API for endpoint \"unix:///run/containerd/containerd.sock\": rpc error: code = Unimplemented desc = unknown service runtime.v1.RuntimeService"
+I0621 21:02:09.909704   51654 ssh_runner.go:194] Run: sudo /usr/local/bin/crictl version
+I0621 21:02:09.930726   51654 retry.go:85] will retry after 13.6s: Temporary Error: sudo /usr/local/bin/crictl version: Process exited with status 1
+stdout:
+
+stderr:
+time="2026-06-21T15:32:09Z" level=fatal msg="validate service connection: validate CRI v1 runtime API for endpoint \"unix:///run/containerd/containerd.sock\": rpc error: code = Unimplemented desc = unknown service runtime.v1.RuntimeService"
+I0621 21:02:23.510030   51654 ssh_runner.go:194] Run: sudo /usr/local/bin/crictl version
+I0621 21:02:23.533333   51654 retry.go:85] will retry after 11.4s: Temporary Error: sudo /usr/local/bin/crictl version: Process exited with status 1
+stdout:
+
+stderr:
+time="2026-06-21T15:32:23Z" level=fatal msg="validate service connection: validate CRI v1 runtime API for endpoint \"unix:///run/containerd/containerd.sock\": rpc error: code = Unimplemented desc = unknown service runtime.v1.RuntimeService"
+I0621 21:02:34.956771   51654 ssh_runner.go:194] Run: sudo /usr/local/bin/crictl version
+I0621 21:02:34.977132   51654 retry.go:85] will retry after 21.4s: Temporary Error: sudo /usr/local/bin/crictl version: Process exited with status 1
+stdout:
+
+stderr:
+time="2026-06-21T15:32:34Z" level=fatal msg="validate service connection: validate CRI v1 runtime API for endpoint \"unix:///run/containerd/containerd.sock\": rpc error: code = Unimplemented desc = unknown service runtime.v1.RuntimeService"
+I0621 21:02:56.332076   51654 ssh_runner.go:194] Run: sudo /usr/local/bin/crictl version
+I0621 21:02:56.356983   51654 out.go:203] 
+W0621 21:02:56.361429   51654 out.go:285] ❌  Exiting due to RUNTIME_ENABLE: Failed to start container runtime: Temporary Error: sudo /usr/local/bin/crictl version: Process exited with status 1
+stdout:
+
+stderr:
+time="2026-06-21T15:32:56Z" level=fatal msg="validate service connection: validate CRI v1 runtime API for endpoint \"unix:///run/containerd/containerd.sock\": rpc error: code = Unimplemented desc = unknown service runtime.v1.RuntimeService"
+
+W0621 21:02:56.361473   51654 out.go:285] 
+W0621 21:02:56.361730   51654 out.go:308] [31m╭───────────────────────────────────────────────────────────────────────────────────────────╮[0m
+[31m│[0m                                                                                           [31m│[0m
+[31m│[0m    😿  If the above advice does not help, please let us know:                             [31m│[0m
+[31m│[0m    👉  https://github.com/kubernetes/minikube/issues/new/choose                           [31m│[0m
+[31m│[0m                                                                                           [31m│[0m
+[31m│[0m    Please run `minikube logs --file=logs.txt` and attach logs.txt to the GitHub issue.    [31m│[0m
+[31m│[0m                                                                                           [31m│[0m
+[31m╰───────────────────────────────────────────────────────────────────────────────────────────╯[0m
+I0621 21:02:56.370183   51654 out.go:203] 
+
+
+==> container status <==
+command /bin/bash -c "sudo `which crictl || echo crictl` ps -a || sudo docker ps -a" failed with error: /bin/bash -c "sudo `which crictl || echo crictl` ps -a || sudo docker ps -a": Process exited with status 1
+stdout:
+
+stderr:
+time="2026-06-21T15:34:50Z" level=fatal msg="validate service connection: validate CRI v1 runtime API for endpoint \"unix:///run/containerd/containerd.sock\": rpc error: code = Unimplemented desc = unknown service runtime.v1.RuntimeService"
+Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+
+
+==> containerd <==
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858074401Z" level=info msg="runtime interface created"
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858078128Z" level=info msg="created NRI interface"
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858085342Z" level=info msg="loading plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858129139Z" level=info msg="skip loading plugin" error="failed to check mkfs.erofs availability: failed to run mkfs.erofs --help: exec: \"mkfs.erofs\": executable file not found in $PATH: skip plugin" id=io.containerd.differ.v1.erofs type=io.containerd.differ.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858143315Z" level=info msg="loading plugin" id=io.containerd.differ.v1.walking type=io.containerd.differ.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858152997Z" level=info msg="loading plugin" id=io.containerd.lease.v1.manager type=io.containerd.lease.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858166132Z" level=info msg="loading plugin" id=io.containerd.mount-manager.v1.bolt type=io.containerd.mount-manager.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858267992Z" level=info msg="loading plugin" id=io.containerd.service.v1.containers-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858288138Z" level=info msg="loading plugin" id=io.containerd.service.v1.content-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858298749Z" level=info msg="loading plugin" id=io.containerd.service.v1.diff-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858323680Z" level=info msg="loading plugin" id=io.containerd.service.v1.images-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858334590Z" level=info msg="loading plugin" id=io.containerd.service.v1.introspection-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858345618Z" level=info msg="loading plugin" id=io.containerd.service.v1.namespaces-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858358829Z" level=info msg="loading plugin" id=io.containerd.service.v1.snapshots-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858374103Z" level=info msg="loading plugin" id=io.containerd.shim.v1.manager type=io.containerd.shim.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858385030Z" level=info msg="loading plugin" id=io.containerd.runtime.v2.task type=io.containerd.runtime.v2
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858422037Z" level=info msg="loading plugin" id=io.containerd.service.v1.tasks-service type=io.containerd.service.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858440851Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.containers type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858450503Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.content type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858458608Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.diff type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858466268Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.events type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858474168Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.images type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858482604Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.introspection type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858489978Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.leases type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858502131Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.mounts type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858516525Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.namespaces type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858526536Z" level=info msg="loading plugin" id=io.containerd.sandbox.store.v1.local type=io.containerd.sandbox.store.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858534142Z" level=info msg="loading plugin" id=io.containerd.transfer.v1.local type=io.containerd.transfer.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858553027Z" level=info msg="loading plugin" id=io.containerd.cri.v1.images type=io.containerd.cri.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858608560Z" level=warning msg="Found 'DiscardUnpackedLayers' in CRI config which is incompatible with transfer service (not supported with transfer service). Falling back to local image pull mode."
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858637673Z" level=info msg="Get image filesystem path \"/var/lib/containerd/io.containerd.snapshotter.v1.overlayfs\" for snapshotter \"overlayfs\""
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858648943Z" level=info msg="Start snapshots syncer"
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858669625Z" level=info msg="loading plugin" id=io.containerd.cri.v1.runtime type=io.containerd.cri.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858778483Z" level=warning msg="Ignoring unknown key in TOML for plugin" error="strict mode: fields in the document are missing in the target struct" key="containerd untrusted_workload_runtime" plugin=io.containerd.cri.v1.runtime
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.858953825Z" level=info msg="starting cri plugin" config="{\"containerd\":{\"defaultRuntimeName\":\"runc\",\"runtimes\":{\"runc\":{\"runtimeType\":\"io.containerd.runc.v2\",\"runtimePath\":\"\",\"PodAnnotations\":null,\"ContainerAnnotations\":null,\"options\":{\"BinaryName\":\"\",\"CriuImagePath\":\"\",\"CriuWorkPath\":\"\",\"IoGid\":0,\"IoUid\":0,\"NoNewKeyring\":false,\"Root\":\"\",\"ShimCgroup\":\"\",\"SystemdCgroup\":true},\"privileged_without_host_devices\":false,\"privileged_without_host_devices_all_devices_allowed\":false,\"cgroupWritable\":false,\"baseRuntimeSpec\":\"\",\"cniConfDir\":\"\",\"cniMaxConfNum\":0,\"snapshotter\":\"\",\"sandboxer\":\"podsandbox\",\"io_type\":\"\"}},\"ignoreBlockIONotEnabledErrors\":false,\"ignoreRdtNotEnabledErrors\":false},\"cni\":{\"binDir\":\"\",\"binDirs\":[\"/opt/cni/bin\"],\"confDir\":\"/etc/cni/net.d\",\"maxConfNum\":1,\"setupSerially\":false,\"confTemplate\":\"\",\"ipPref\":\"\",\"useInternalLoopback\":false},\"enableSelinux\":false,\"selinuxCategoryRange\":1024,\"maxContainerLogLineSize\":16384,\"disableApparmor\":false,\"restrictOOMScoreAdj\":false,\"disableProcMount\":false,\"unsetSeccompProfile\":\"\",\"tolerateMissingHugetlbController\":true,\"disableHugetlbController\":true,\"device_ownership_from_security_context\":false,\"ignoreImageDefinedVolumes\":false,\"netnsMountsUnderStateDir\":false,\"enableUnprivilegedPorts\":true,\"enableUnprivilegedICMP\":true,\"enableCDI\":true,\"cdiSpecDirs\":[\"/etc/cdi\",\"/var/run/cdi\"],\"drainExecSyncIOTimeout\":\"0s\",\"ignoreDeprecationWarnings\":null,\"containerdRootDir\":\"/var/lib/containerd\",\"containerdEndpoint\":\"/run/containerd/containerd.sock\",\"rootDir\":\"/var/lib/containerd/io.containerd.grpc.v1.cri\",\"stateDir\":\"/run/containerd/io.containerd.grpc.v1.cri\"}"
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859001315Z" level=info msg="loading plugin" id=io.containerd.podsandbox.controller.v1.podsandbox type=io.containerd.podsandbox.controller.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859042628Z" level=info msg="loading plugin" id=io.containerd.sandbox.controller.v1.shim type=io.containerd.sandbox.controller.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859100535Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandbox-controllers type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859122879Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.sandboxes type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859143435Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.snapshots type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859152248Z" level=info msg="loading plugin" id=io.containerd.streaming.v1.manager type=io.containerd.streaming.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859164427Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.streaming type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859173525Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.tasks type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859181443Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.transfer type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859190175Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.version type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859197314Z" level=info msg="loading plugin" id=io.containerd.monitor.container.v1.restart type=io.containerd.monitor.container.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859254346Z" level=info msg="loading plugin" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859269653Z" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.tracing.processor.v1.otlp type=io.containerd.tracing.processor.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859282152Z" level=info msg="loading plugin" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859290143Z" level=info msg="skip loading plugin" error="skip plugin: tracing endpoint not configured" id=io.containerd.internal.v1.tracing type=io.containerd.internal.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859299968Z" level=info msg="loading plugin" id=io.containerd.ttrpc.v1.otelttrpc type=io.containerd.ttrpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859309985Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.healthcheck type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859317780Z" level=info msg="loading plugin" id=io.containerd.grpc.v1.cri type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859341857Z" level=info msg="Connect containerd service"
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859584775Z" level=info msg="using experimental NRI integration - disable nri plugin to prevent this"
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.859840656Z" level=warning msg="failed to load plugin" error="failed to create CRI service: failed to create cni conf monitor for default: failed to create fsnotify watcher: too many open files" id=io.containerd.grpc.v1.cri type=io.containerd.grpc.v1
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.860022356Z" level=info msg=serving... address=/run/containerd/containerd.sock.ttrpc
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.860095599Z" level=info msg=serving... address=/run/containerd/containerd.sock
+Jun 21 15:31:57 minikube containerd[625]: time="2026-06-21T15:31:57.860167778Z" level=info msg="containerd successfully booted in 0.015534s"
+Jun 21 15:31:57 minikube systemd[1]: Started containerd.service - containerd container runtime.
+
+
+==> describe nodes <==
+command /bin/bash -c "sudo /var/lib/minikube/binaries/v1.35.1/kubectl describe nodes --kubeconfig=/var/lib/minikube/kubeconfig" failed with error: /bin/bash -c "sudo /var/lib/minikube/binaries/v1.35.1/kubectl describe nodes --kubeconfig=/var/lib/minikube/kubeconfig": Process exited with status 1
+stdout:
+
+stderr:
+sudo: /var/lib/minikube/binaries/v1.35.1/kubectl: command not found
+
+
+==> dmesg <==
+[Jun21 13:04] [Firmware Bug]: TSC ADJUST: CPU0: -18465776 force to 0
+[  +0.000000] x86/cpu: SGX disabled or unsupported by BIOS.
+[  -0.111431] [Firmware Bug]: TSC ADJUST differs within socket(s), fixing all errors
+[  +0.116513]  #2 #3
+[  +0.000475] MMIO Stale Data CPU bug present and SMT on, data leak possible. See https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html for more details.
+[  +0.280411] hpet_acpi_add: no address or irqs in _CRS
+[  +0.138702] usb: port power management may be unreliable
+[  +0.000420] i8042: PNP: PS/2 appears to have AUX port disabled, if this is incorrect please boot with i8042.nopnp
+[  +0.010645] ENERGY_PERF_BIAS: Set to 'normal', was 'performance'
+[  +0.444787] systemd[1]: /usr/lib/systemd/system/systemd-udevd.service:56: System call bpf cannot be resolved as libseccomp is not available, ignoring: Operation not supported
+[  +0.627229] pxa2xx-spi pxa2xx-spi.4: no DMA channels available, using PIO
+[  +3.623935] kauditd_printk_skb: 15 callbacks suppressed
+[  +0.079629] ACPI BIOS Error (bug): Could not resolve symbol [\DPPP], AE_NOT_FOUND (20251212/psargs-332)
+[  +0.000015] ACPI Error: Aborting method \_SB.IETM.IDSP due to previous error (AE_NOT_FOUND) (20251212/psparse-529)
+[  +0.000026] ACPI Warning: \_SB.IETM._TRT: Return Package has no elements (empty) (20251212/nsprepkg-94)
+[  +0.508152] asus_armoury: No matching power limits found for this system
+[  +0.131539] asus_wmi: fan_curve_get_factory_default (0x00110024) failed: -19
+[  +0.000192] asus_wmi: fan_curve_get_factory_default (0x00110025) failed: -19
+[  +0.000185] asus_wmi: fan_curve_get_factory_default (0x00110032) failed: -19
+[  +0.318012] spi-nor spi1.0: supply vcc not found, using dummy regulator
+[  +0.442494] nvme nvme0: using unchecked data buffer
+[  +0.437830] ACPI BIOS Error (bug): Could not resolve symbol [\DPPP], AE_NOT_FOUND (20251212/psargs-332)
+[  +0.000014] ACPI Error: Aborting method \_SB.IETM.IDSP due to previous error (AE_NOT_FOUND) (20251212/psparse-529)
+[  +0.000007] ACPI Error: Aborting method \_SB.IETM._OSC due to previous error (AE_NOT_FOUND) (20251212/psparse-529)
+[  +0.986294] Bluetooth: hci0: HCI LE Coded PHY feature bit is set, but its usage is not supported.
+
+
+==> kernel <==
+ 15:34:50 up  2:30,  0 user,  load average: 0.90, 0.68, 0.66
+Linux minikube 7.0.12-201.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Thu Jun 11 01:30:16 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+
+
+==> kubelet <==
+-- No entries --
+
